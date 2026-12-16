@@ -1,7 +1,7 @@
 export function getCSS() {
   return `
 /* ===== TRADE LICENCE SOLUTIONS — MAVERICK DIGITAL BUILD ===== */
-/* Brand: Navy #1b3a6b + Orange #f5a623 (from logo) */
+/* Brand: Navy #004786 + Orange #fd941a (from logo) */
 
 :root {
   --white: #ffffff;
@@ -10,10 +10,10 @@ export function getCSS() {
   --mid-grey: #8c919a;
   --dark-grey: #4a4f5a;
   --near-black: #1a1d23;
-  --navy: #1b3a6b;
+  --navy: #004786;
   --navy-mid: #2a5298;
   --navy-light: #e8eef7;
-  --orange: #f5a623;
+  --orange: #fd941a;
   --orange-dark: #d4891a;
   --orange-light: #fef3e0;
   --text: #2d3340;
@@ -88,7 +88,7 @@ strong { font-weight: 600; }
 }
 
 .nav__logo img {
-  height: 78px;
+  height: 60px;
   width: auto;
   display: block;
 }

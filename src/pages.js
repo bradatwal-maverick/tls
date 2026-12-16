@@ -1008,7 +1008,7 @@ export const pages = {
               <img src="/images/dan-headshot.jpg" alt="Dan Pleaner, founder of Trade Licence Solutions" loading="lazy" style="max-width:100%;border-radius:12px;">
             </div>
             <div>
-              <p class="section-label" style="color:var(--orange,#f5a623);">My story</p>
+              <p class="section-label" style="color:var(--orange,#fd941a);">My story</p>
               <h2>Dedicated to help you get licensed.</h2>
               <p>As a dedicated professional with extensive experience in the residential construction sector, I have had the privilege of supporting countless tradespeople across New South Wales in obtaining their builder licences.</p>
               <p>During my tenure with the Housing Industry Association (HIA), I provided tailored guidance on licensing pathways, regulatory compliance, and qualification requirements, helping tradies navigate the often-complex application process with confidence and clarity.</p>
