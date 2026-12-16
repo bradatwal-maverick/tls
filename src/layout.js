@@ -44,6 +44,8 @@ function organizationJsonLd() {
     telephone: '+61412767129',
     description: 'Trade licence specialist helping tradies and builders get builder, company, mutual recognition and trade contractor licences in all 8 Australian states and territories. Dan Pleaner answers his own phone.',
     areaServed: AU_STATES.map((name) => ({ '@type': 'AdministrativeArea', name, containedInPlace: { '@type': 'Country', name: 'Australia' } })),
+    logo: `${SITE}/images/logo.png`,
+    image: `${SITE}/images/logo.png`,
     founder: { '@type': 'Person', name: 'Dan Pleaner' },
   });
 }
@@ -81,7 +83,8 @@ export function layout(page, css, ctx = {}) {
   const callBar = ctx.path === '/contact' ? '' : `<div class="call-bar" role="complementary" aria-label="Contact">
   <div class="call-bar__inner">
     <p>Ready to get your licence? Dan answers his own phone.</p>
-    <a href="/contact" class="btn btn--navy">Book a Callback</a>
+    <a href="/check-eligibility" class="btn btn--navy">Check eligibility</a>
+    <a href="tel:+61412767129" class="btn btn--call">Call Dan on 0412 767 129</a>
   </div>
 </div>
 `;
@@ -109,13 +112,17 @@ export function layout(page, css, ctx = {}) {
   <meta property="og:title" content="${title}">
   <meta property="og:description" content="${description}">
   <meta property="og:url" content="${pageUrl}">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://tradelicencesolutions.com.au/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://tradelicencesolutions.com.au/images/og-image.png">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
-  <meta name="theme-color" content="#0b5cad">
+  <meta name="theme-color" content="#004786">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -131,7 +138,7 @@ ${organizationJsonLd()}${faqJsonLd(page.content || '')}${page.schema ? `\n  <scr
   <nav class="nav" role="navigation" aria-label="Main navigation">
     <input type="checkbox" id="nav-check" class="nav__check" aria-label="Menu" aria-expanded="false">
     <a href="/" class="nav__logo" aria-label="Trade Licence Solutions — home">
-      <img src="/images/logo.png" alt="Trade Licence Solutions" width="78" height="78">
+      <img src="/images/logo.png" alt="Trade Licence Solutions" width="180" height="60">
     </a>
     <ul id="nav-menu" class="nav__links" role="list">
       <li class="nav__item nav__item--has-sub">
@@ -164,9 +171,10 @@ ${organizationJsonLd()}${faqJsonLd(page.content || '')}${page.schema ? `\n  <scr
         </ul>
       </li>
       <li class="nav__item"><a href="/pricing">Pricing</a></li>
-      <li class="nav__item"><a href="/contact" class="nav__cta">Book a Callback</a></li>
+      <li class="nav__item"><a href="/check-eligibility" class="nav__cta">Check eligibility</a></li>
     </ul>
     <div class="nav__actions">
+      <a href="tel:+61412767129" class="nav__call" aria-label="Call Dan on 0412 767 129" title="Call Dan on 0412 767 129"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></a>
       <label for="nav-check" class="nav__toggle" title="Menu">
         <span class="nav__toggle-bar"></span>
         <span class="nav__toggle-bar"></span>
@@ -215,22 +223,26 @@ ${callBar}
     <div class="footer-col">
       <h3>By state</h3>
       <ul>
-        <li><a href="/australian-capital-territory">ACT</a></li>
+        <li><a href="/australian-capital-territory">Australian Capital Territory</a></li>
         <li><a href="/new-south-wales">New South Wales</a></li>
+        <li><a href="/northern-territory">Northern Territory</a></li>
         <li><a href="/queensland">Queensland</a></li>
         <li><a href="/south-australia">South Australia</a></li>
+        <li><a href="/tasmania">Tasmania</a></li>
         <li><a href="/victoria">Victoria</a></li>
+        <li><a href="/western-australia">Western Australia</a></li>
         <li><a href="/states">All states →</a></li>
       </ul>
     </div>
   </div>
   <div class="footer-bottom">
+    <p class="footer-contact">Call Dan on <a href="tel:+61412767129">0412 767 129</a></p>
     <p>© 2026 Trade Licence Solutions · <a href="/privacy" style="color:rgba(255,255,255,0.65);">Privacy &amp; Terms</a></p>
     <p class="footer-credit">Future proofed by <a href="${credit}" target="_blank" rel="noopener">Maverick Digital &amp; AI</a></p>
   </div>
 </footer>
 
-<a href="/contact" class="ask-dan" aria-label="Check Eligibility in 30 Secs">
+<a href="/check-eligibility" class="ask-dan" aria-label="Check Eligibility in 30 Secs">
   <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H9l-5 4v-4H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg>
   <span class="ask-dan__long">Check Eligibility in 30 Secs</span><span class="ask-dan__short">Check in 30 Sec</span>
 </a>

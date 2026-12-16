@@ -58,7 +58,7 @@
   };
   var ABBR = {nsw:"NSW",qld:"QLD",vic:"VIC",act:"ACT",sa:"SA",wa:"WA",tas:"TAS",nt:"NT"};
   var STATE_ORDER = ["act","nsw","nt","qld","sa","tas","vic","wa"];
-  var TYPE_LABELS = {builder:"Builder licence",company:"Company licence",mutual:"Mutual recognition",trade:"Trade licence"};
+  var TYPE_LABELS = {builder:"Builder licence",company:"Company licence",mutual:"Mutual recognition",trade:"Trade licence",electrical:"Electrical or plumbing licence"};
   var TOTAL = 5;
 
   // Jargon Buster — same in-place pop-up everywhere on the site. Click, not hover. Never a link out.
@@ -126,6 +126,9 @@
   // Question tree. Each option either goes to a follow-up question or ends with a result.
   // Built per state, because the builder and trade questions use that state's own numbers.
   function getNode(key){
+    if(key==="electrical") return {q:"Do you hold a "+jt("cert3","Cert III")+" in an electrical or plumbing trade?",opts:[
+      {t:"Yes",end:true,exp:true},
+      {t:"Not yet",end:true,exp:false}]};
     var s = STATES[st], b = s.builder;
     // Jargon terms go in the question, never inside an answer button, so a tap on an answer always picks it.
     if(key==="builder") return {q:"Do you hold a "+jt(b.qualKey,b.qualShort)+" or higher?",opts:[
@@ -164,6 +167,10 @@
 
   function verdict(type, score, exp){
     var s = STATES[st], b = s.builder, where = s.inName || s.name;
+    if(type==="electrical"){
+      if(exp) return {k:"green",head:"Electrical or plumbing looks likely",pts:["Rules differ by state and by trade, so Dan checks your exact licence and fee on your free call.","Then we line up your evidence and referees."]};
+      return {k:"red",head:"Start with the trade qualification",pts:["Most electrical and plumbing licences need a Cert III in the trade first.","We can point you to the right course."]};
+    }
     if(type==="builder"){
       if(score===2&&exp) return {k:"green",head:"You look ready for your builder licence",pts:["Next we line up your evidence and referee statements.","Most knock-backs come from paperwork, not experience."]};
       if(score===2) return {k:"amber",head:"Qualified, building your experience",pts:[b.years ? "In "+where+" you'll usually need about "+years(b)+" of relevant on-site work." : "In "+where+" your on-site experience is checked case by case, with a work history and an interview.","Talk to Dan about what counts as experience."]};
@@ -194,7 +201,9 @@
   // page separates the home page tool from the standalone /check-eligibility page in the Intent tab
   var PAGE = location.pathname === '/check-eligibility' ? 'eligibility' : 'home';
   function track(type, detail){ if (window.trackIntent) trackIntent(type, Object.assign({page: PAGE}, detail || {})); }
-  function go(fn){ history.push(fn); fn(); }
+  // The NSW licence card is only right for NSW, so it shows only when NSW is picked.
+  function syncCard(){ var c = document.querySelector(".tool-hero-card"); if(c) c.hidden = (st !== "nsw"); }
+  function go(fn){ history.push(fn); fn(); syncCard(); }
   function back(){ history.pop(); var prev = history.pop(); go(prev || showState); }
   function progress(n){
     var h = '<div class="q-progress" aria-hidden="true">';
@@ -223,7 +232,7 @@
   function showType(){
     track('tool_step', { step: 'type' });
     var h = progress(2) + '<p class="q-question">What licence do you need?</p><div class="q-opts">';
-    [["builder","Builder licence","Run your own building jobs"],["company","Company licence","Your business is a company"],["mutual","Mutual recognition","Licensed in another state or NZ"],["trade","Trade licence","Carpentry, painting, bricklaying and more"]].forEach(function(t){
+    [["builder","Builder licence","Run your own building jobs"],["company","Company licence","Your business is a company"],["mutual","Mutual recognition","Licensed in another state or NZ"],["electrical","Electrical or plumbing","Electrician, plumber or drainer"],["trade","Trade licence","Carpentry, painting, bricklaying and more"]].forEach(function(t){
       h += '<button type="button" class="q-opt" data-t="'+t[0]+'">'+t[1]+'<small>'+t[2]+'</small></button>';
     });
     tool.innerHTML = h + '</div>' + backBtn();
@@ -261,25 +270,47 @@
 
   function showResult(r){
     var s = STATES[st];
-    var rules = '<div class="rules"><strong>'+s.name+' rules</strong><ul>';
+    var rules = '<div class="rules"><strong>Here\'s what '+s.name+' also needs</strong><ul>';
     s.rules.forEach(function(x){ rules += '<li>'+x+'</li>'; });
     rules += '</ul><p class="fine" style="margin-top:6px">Regulator: '+s.regulator+'.</p></div>';
-    var label = {green:"Ready to apply",amber:"Nearly there",red:"First step needed"}[r.k];
+    var label = {green:"Looks promising",amber:"Nearly there",red:"First step needed"}[r.k];
     var refCode = "TLS-" + (Date.now() % 100000).toString().padStart(5, "0");
     var today = new Date().toLocaleDateString("en-AU", {day:"numeric", month:"short", year:"numeric"});
     var cert = '<div class="ready-card ready-'+r.k+'"><span class="ready-label">Licence Ready Check</span>'+
       '<strong class="ready-verdict">'+label+' &mdash; '+TYPE_LABELS[type]+'</strong>'+
       '<span class="ready-meta">'+s.name+' &middot; Ref '+refCode+' &middot; '+today+'</span></div>';
+    var lead = '<form class="lead-form" method="POST" action="/contact-submitted">'+
+      '<h4>Send me my result and next steps</h4>'+
+      '<p class="fine">Dan calls you back to talk it through. Your details go only to Dan.</p>'+
+      '<label>Your name<input type="text" name="name" required autocomplete="name"></label>'+
+      '<label>Mobile<input type="tel" name="phone" required autocomplete="tel"></label>'+
+      '<label>Email (optional)<input type="email" name="email" autocomplete="email"></label>'+
+      '<input type="hidden" name="state" value="'+ABBR[st]+'">'+
+      '<input type="hidden" name="licence" value="'+TYPE_LABELS[type]+'">'+
+      '<input type="hidden" name="message" value="Eligibility check: '+label+'. '+r.head+'">'+
+      '<input type="hidden" name="page" value="/check-eligibility">'+
+      '<div class="hp" aria-hidden="true"><label>Leave this field empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>'+
+      '<div id="ts-lead" class="ts-lead"></div>'+
+      '<button type="submit" class="btn btn--primary">Send my result</button></form>';
     var html = progress(5) + '<div class="result '+r.k+'"><span class="badge">'+label+'</span><h3>'+r.head+'</h3><ul>';
     r.pts.forEach(function(p){ html += '<li>'+p+'</li>'; });
-    html += '</ul>'+rules+cert+'<div class="actions"><a class="btn btn-hivis" href="'+s.page+'">'+s.name+' details</a><a class="btn btn-ghost" href="/contact?state='+st+'&amp;licence='+encodeURIComponent(TYPE_LABELS[type])+'">Send to Dan</a></div>'+
-      (r.k === 'green' ? '<div class="actions"><a class="btn btn-ghost" href="/apply" onclick="if(window.trackEvent)trackEvent(\'apply_now_click\',{step:\'eligibility\',licence:\''+(type||'')+'\'});if(window.trackIntent)trackIntent(\'apply_click\',{step:\'eligibility\',page:\''+PAGE+'\',licence:\''+(type||'')+'\'})">Apply now</a></div>' : '') + '</div>';
+    html += '</ul>'+cert+rules+lead+'<div class="actions"><a class="btn btn-ghost" href="'+s.page+'">'+s.name+' details</a>'+
+      (r.k === 'green' ? '<a class="btn btn-ghost" href="/apply" onclick="if(window.trackEvent)trackEvent(\'apply_now_click\',{step:\'eligibility\',licence:\''+(type||'')+'\'});if(window.trackIntent)trackIntent(\'apply_click\',{step:\'eligibility\',page:\''+PAGE+'\',licence:\''+(type||'')+'\'})">Apply now</a>' : '') + '</div></div>';
     html += '<button type="button" class="q-back" id="q-again">Start again</button>';
     tool.innerHTML = html;
     bindJargon();
+    renderLeadCaptcha();
     if (window.trackEvent) trackEvent('tool_complete', { licence_type: type, state: st, result: r.k });
     track('tool_result', { licence: type || '', state: st || '', result: r.k });
     document.getElementById("q-again").addEventListener("click", function(){ history = []; go(LOCKED && STATES[LOCKED] ? showType : showState); });
+  }
+
+  // Turnstile (the same CAPTCHA as the contact form) is drawn into the result form once it has loaded.
+  function renderLeadCaptcha(tries){
+    var box = document.getElementById("ts-lead"), key = document.body.dataset.tsKey;
+    if (!box || !key) return;
+    if (window.turnstile) { turnstile.render(box, {sitekey: key}); return; }
+    if ((tries || 0) < 50) setTimeout(function(){ renderLeadCaptcha((tries || 0) + 1); }, 200);
   }
 
   if(LOCKED && STATES[LOCKED]){ st = LOCKED; go(STATES[LOCKED].verified ? showType : showUnverified); }

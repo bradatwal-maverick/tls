@@ -1,7 +1,7 @@
 export function getCSS() {
   return `
 /* ===== TRADE LICENCE SOLUTIONS — MAVERICK DIGITAL BUILD ===== */
-/* Brand: Navy #1b3a6b + Orange #f5a623 (from logo) */
+/* Brand: Navy #004786 + Orange #fd941a (from logo) */
 
 :root {
   --white: #ffffff;
@@ -10,10 +10,10 @@ export function getCSS() {
   --mid-grey: #8c919a;
   --dark-grey: #4a4f5a;
   --near-black: #1a1d23;
-  --navy: #1b3a6b;
+  --navy: #004786;
   --navy-mid: #2a5298;
   --navy-light: #e8eef7;
-  --orange: #f5a623;
+  --orange: #fd941a;
   --orange-dark: #d4891a;
   --orange-light: #fef3e0;
   --text: #2d3340;
@@ -88,7 +88,7 @@ strong { font-weight: 600; }
 }
 
 .nav__logo img {
-  height: 78px;
+  height: 60px;
   width: auto;
   display: block;
 }
@@ -699,5 +699,19 @@ details[open] summary::after { content: '−'; }
   .easy p, .easy li { font-size: 1.05rem; }
   .step-cards li { padding-left: 4rem; }
 }
+
+/* Call Dan (mobile header), footer phone line */
+.footer-contact { margin: 0 0 0.5rem; color: rgba(255,255,255,0.85); }
+.footer-contact a { color: #fff; font-weight: 700; }
+@media (max-width: 600px) { .ask-dan { bottom: 14px; right: 14px; } }
+
+/* Eligibility result: name, mobile and email capture */
+.lead-form { margin-top: 1.25rem; padding-top: 1rem; border-top: 1px solid #e3e6ea; }
+.lead-form h4 { margin: 0 0 0.3rem; font-size: 1.1rem; }
+.lead-form label { display: block; margin: 0.6rem 0 0.2rem; font-weight: 600; }
+.lead-form input[type=text], .lead-form input[type=tel], .lead-form input[type=email] { width: 100%; padding: 0.7rem; border: 1px solid #b9c0c8; border-radius: 6px; font: inherit; box-sizing: border-box; }
+.lead-form .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.lead-form .btn { margin-top: 0.9rem; width: 100%; }
+.ts-lead { margin: 0.8rem 0; min-height: 65px; }
   `;
 }
