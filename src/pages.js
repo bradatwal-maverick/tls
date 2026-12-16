@@ -13,7 +13,7 @@ export const pages = {
 
   // ===== COMPANY LICENCE =====
   '/company-licence': {
-    title: 'Company Contractor Licence — NSW & QLD from $550 | Trade Licence Solutions',
+    title: 'Company Contractor Licence — NSW & QLD from $550 | TLS',
     description: 'Your Pty Ltd company must hold its own contractor licence. Dan Pleaner gets company licences approved in NSW and QLD from $550 — fast, compliant, done right.',
     schema: {
       '@context': 'https://schema.org',
@@ -217,7 +217,7 @@ export const pages = {
 
   // ===== BUILDER LICENCE =====
   '/builder-licence': {
-    title: 'Builder Licence Application Help — All States from $2,000 | Trade Licence Solutions',
+    title: 'Builder Licence Help — All States from $2,000 | TLS',
     description: 'Get your builder licence application done right the first time. Dan Pleaner handles your Building Commission NSW or QBCC application from $2,000.',
     schema: {
       '@context': 'https://schema.org',
@@ -396,8 +396,8 @@ export const pages = {
 
   // ===== ELECTRICAL AND PLUMBING =====
   '/electrical-plumbing-licence': {
-    title: 'Electrical and Plumbing Licence Help — Step by Step | Trade Licence Solutions',
-    description: 'Electrical and plumbing licences in NSW explained in plain English. Dan Pleaner helps electricians and plumbers get the right licence, from first step to licence in hand.',
+    title: 'Electrical and Plumbing Licence Help | TLS',
+    description: 'Electrical and plumbing licences in NSW explained in plain English. Dan Pleaner helps electricians and plumbers get licensed, step by step.',
     schema: {
       '@context': 'https://schema.org',
       '@type': 'Service',
@@ -488,7 +488,7 @@ export const pages = {
   // ===== PRICING =====
   '/pricing': {
     title: 'Pricing — Trade Licence Solutions',
-    description: 'Clear licence pricing for builders, trade contractors, company, electrical and plumbing and mutual recognition. Free 15-minute call first, then a $150 consultation credited to your full fee.',
+    description: 'Licence prices for builders, trades, companies, electrical and plumbing, and mutual recognition. Free 15-minute call, then a $150 consultation off your fee.',
     content: `
       <section class="hero hero--inner">
         <div class="container">

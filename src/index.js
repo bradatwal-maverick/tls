@@ -14,7 +14,7 @@ import { withSiteSettings } from './settings.js';
 const SITE = 'https://tradelicencesolutions.com.au';
 const PHONE_DISPLAY = '0412 767 129';
 // Sitemap lastmod: the date the site content last changed (bump it when pages change)
-const LAST_UPDATED = '2026-11-10';
+const LAST_UPDATED = '2026-12-16';
 
 const SECURITY_HEADERS = {
   'X-Content-Type-Options': 'nosniff',
@@ -510,7 +510,6 @@ function indexablePaths() {
     '/',
     ...Object.entries(pages).filter(([p, page]) => !page.noindex && !skip.has(p)).map(([p]) => p),
     '/check-eligibility',
-    '/apply',
     ...STATE_PAGES.map(([slug]) => `/${slug}`),
   ];
 }
