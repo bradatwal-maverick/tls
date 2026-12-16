@@ -44,27 +44,27 @@ export const pages = {
           </ul>
 
           <div class="quick-answer" style="margin-top:2rem;">
-            <p><strong>In short:</strong> If your Pty Ltd company contracts, sub-contracts or advertises residential building work worth more than $5,000 (incl GST), the company itself must hold a contractor licence — a director's personal licence is not enough. Dan prepares and lodges company contractor licence applications in NSW and QLD <strong>from $550</strong> and follows up with the regulator until it's issued.</p>
+            <p><strong>In short:</strong> If your Pty Ltd company contracts, sub-contracts or advertises residential building work worth more than $5,000 (incl GST), the company itself must hold a contractor licence — a director's personal licence is not enough. Dan prepares company contractor licence applications in NSW and QLD <strong>from $550</strong>. We prepare it, you lodge it, and we stay with you until it's issued.</p>
           </div>
 
           <div class="alert-box">
-            <strong>Important:</strong> Operating without a company contractor licence carries serious fines in NSW. This is not a technicality — it is actively enforced by NSW Fair Trading and the QBCC.
+            <strong>Important:</strong> Operating without a company contractor licence carries serious fines in NSW. This is not a technicality — it is actively enforced by Building Commission NSW and the QBCC.
           </div>
 
           <h2>The issue catching building businesses off guard</h2>
           <p>Here's the scenario Dan sees regularly — and it affects businesses that have been operating for years.</p>
           <p>A licensed builder sets up a company to run their building operations. Their individual contractor licence is current and valid. They're experienced, qualified, and doing good work. But the company itself — the entity entering contracts with clients, signing quotes, and advertising building services — doesn't hold its own contractor licence.</p>
           <p>In NSW, this is a direct breach of the <em>Home Building Act 1989</em>. In Queensland, it's a breach of QBCC licensing requirements.</p>
-          <p><strong>The rule is clear:</strong> Your company or partnership must hold a contractor licence before it can contract, sub-contract or advertise to do residential building work where the reasonable market cost of labour and materials is more than $5,000 (including GST).</p>
+          <p><strong>The rule is clear:</strong> Your company or partnership must hold a contractor licence before it can contract, sub-contract or advertise to do residential building work where the reasonable market cost of labour and materials is more than $5,000 (including GST) in NSW. Other states set their own thresholds.</p>
 
           <h2 style="margin-top:2rem;">The 7-day supervisor risk</h2>
-          <p>Company licences require a nominated qualified supervisor. If that supervisor leaves your business, you have just 7 days to notify the regulator and nominate a replacement — or your company licence is at risk. Most business owners don't know this rule exists until it's too late. Dan makes sure you do.</p>
+          <p>Company licences require a nominated qualified supervisor. If that supervisor leaves your business, most states set a short deadline to notify the regulator and nominate a replacement (in NSW it is 7 days) — or your company licence is at risk. Most business owners don't know this rule exists until it's too late. Dan makes sure you do.</p>
 
           <h2 style="margin-top:2rem;">What Dan does for you</h2>
           <ul>
             <li>Confirms whether your company needs a licence (and in which states)</li>
             <li>Prepares all documentation and forms</li>
-            <li>Lodges your application with the right regulator</li>
+            <li>Prepares your application and documents for you to lodge</li>
             <li>Follows up until your licence is issued</li>
             <li>Advises on supervisor nomination and ongoing compliance</li>
           </ul>
@@ -79,7 +79,7 @@ export const pages = {
                 <ul class="pricing-card__features">
                   <li>Eligibility check</li>
                   <li>Full document preparation</li>
-                  <li>Application lodgement</li>
+                  <li>Lodgement walkthrough</li>
                   <li>Regulator follow-up</li>
                   <li>Supervisor compliance advice</li>
                 </ul>
@@ -96,7 +96,7 @@ export const pages = {
           <div class="faq-list">
             <details>
               <summary>Does my company need its own licence if I already hold a personal contractor licence?</summary>
-              <div class="faq-answer"><p>Yes, in most cases. In NSW, if your company contracts for residential building work valued over $5,000 (incl GST), the company must hold its own contractor licence — a director's personal licence does not cover the company. Queensland has the same principle under QBCC rules. A free 15-minute call will confirm exactly where your company stands.</p></div>
+              <div class="faq-answer"><p>Yes, in most cases. In NSW, if your company contracts for residential building work valued over $5,000 (incl GST), the company must hold its own contractor licence. Other states set their own thresholds — a director's personal licence does not cover the company. Queensland has the same principle under QBCC rules. A free 15-minute call will confirm exactly where your company stands.</p></div>
             </details>
             <details>
               <summary>How much does a company contractor licence cost?</summary>
@@ -104,11 +104,11 @@ export const pages = {
             </details>
             <details>
               <summary>What happens if my nominated supervisor leaves?</summary>
-              <div class="faq-answer"><p>A company licence needs a nominated qualified supervisor at all times. If they leave, you generally have just 7 days to notify the regulator and nominate a replacement, or the company licence is at risk. Dan advises you on supervisor nomination so this does not catch you out.</p></div>
+              <div class="faq-answer"><p>A company licence needs a nominated qualified supervisor at all times. If they leave, most states set a short deadline to notify the regulator and nominate a replacement (in NSW it is 7 days), or the company licence is at risk. Dan advises you on supervisor nomination so this does not catch you out.</p></div>
             </details>
             <details>
               <summary>Which states does Dan handle company licences in?</summary>
-              <div class="faq-answer"><p>Dan prepares company contractor licence applications across all 8 Australian states and territories. Most company-licence work is in NSW (NSW Fair Trading) and Queensland (QBCC), where the requirement is most strictly enforced.</p></div>
+              <div class="faq-answer"><p>Dan prepares company contractor licence applications across all 8 Australian states and territories. Most company-licence work is in NSW (Building Commission NSW) and Queensland (QBCC), where the requirement is most strictly enforced.</p></div>
             </details>
           </div>
         </div>
@@ -149,7 +149,7 @@ export const pages = {
           </ul>
 
           <div class="quick-answer" style="margin-top:2rem;">
-            <p><strong>In short:</strong> If you already hold a trade or builder licence in one Australian state, mutual recognition lets you work in another state without sitting new exams. Under <strong>Automatic Mutual Recognition (AMR)</strong> you notify the regulator rather than re-apply; some states and licence types still need a formal application. Dan confirms which path applies and handles the paperwork <strong>from $550 per state</strong>.</p>
+            <p><strong>In short:</strong> If you already hold a trade or builder licence in one Australian state, mutual recognition may let you work in another state without sitting new exams. Under <strong>Automatic Mutual Recognition (AMR)</strong> you notify the regulator rather than re-apply; some states and licence types still need a formal application. Dan confirms which path applies and handles the paperwork <strong>from $550 per state</strong>.</p>
           </div>
 
           <h2>Two types of mutual recognition</h2>
@@ -165,12 +165,12 @@ export const pages = {
 
           <div class="state-grid" style="margin-top:1.5rem;">
             <a href="/australian-capital-territory" class="state-tile"><span class="state-tile__name">ACT</span><span class="state-tile__detail">Access Canberra</span></a>
-            <a href="/new-south-wales" class="state-tile"><span class="state-tile__name">NSW</span><span class="state-tile__detail">NSW Fair Trading</span></a>
+            <a href="/new-south-wales" class="state-tile"><span class="state-tile__name">NSW</span><span class="state-tile__detail">Building Commission NSW</span></a>
             <a href="/northern-territory" class="state-tile"><span class="state-tile__name">NT</span><span class="state-tile__detail">NT Building Practitioners Board</span></a>
             <a href="/queensland" class="state-tile"><span class="state-tile__name">QLD</span><span class="state-tile__detail">QBCC</span></a>
             <a href="/south-australia" class="state-tile"><span class="state-tile__name">SA</span><span class="state-tile__detail">CBS</span></a>
             <a href="/tasmania" class="state-tile"><span class="state-tile__name">TAS</span><span class="state-tile__detail">CBOS</span></a>
-            <a href="/victoria" class="state-tile"><span class="state-tile__name">VIC</span><span class="state-tile__detail">Building Commission VIC</span></a>
+            <a href="/victoria" class="state-tile"><span class="state-tile__name">VIC</span><span class="state-tile__detail">Building and Plumbing Commission (BPC)</span></a>
             <a href="/western-australia" class="state-tile"><span class="state-tile__name">WA</span><span class="state-tile__detail">Building and Energy</span></a>
           </div>
 
@@ -179,7 +179,7 @@ export const pages = {
             <li>Confirms whether AMR or standard MR applies in your situation</li>
             <li>Checks your existing licence against the requirements of the target state</li>
             <li>Identifies any gap training or additional documentation needed</li>
-            <li>Prepares and lodges your application or notification</li>
+            <li>We prepare your application or notification, you lodge it, and we stay with you until it's issued</li>
             <li>Follows up with the regulator until you're licensed and working</li>
           </ul>
 
@@ -199,7 +199,7 @@ export const pages = {
             </details>
             <details>
               <summary>Do I need to sit exams again to work in another state?</summary>
-              <div class="faq-answer"><p>Usually not. Mutual recognition is designed so you don't repeat training or exams you've already passed. Dan maps your existing licence and experience across to the new state's requirements and flags any gap before you apply.</p></div>
+              <div class="faq-answer"><p>It may not be. Mutual recognition is designed so you don't repeat training or exams you've already passed. Dan maps your existing licence and experience across to the new state's requirements and flags any gap before you apply.</p></div>
             </details>
             <details>
               <summary>How much does mutual recognition cost?</summary>
@@ -218,13 +218,13 @@ export const pages = {
   // ===== BUILDER LICENCE =====
   '/builder-licence': {
     title: 'Builder Licence Application Help — All States from $2,000 | Trade Licence Solutions',
-    description: 'Get your builder licence approved the first time. Dan Pleaner handles your NSW Fair Trading or QBCC application from $2,000.',
+    description: 'Get your builder licence application done right the first time. Dan Pleaner handles your Building Commission NSW or QBCC application from $2,000.',
     schema: {
       '@context': 'https://schema.org',
       '@type': 'Service',
       name: 'Builder licence application',
       serviceType: 'Builder licence application',
-      description: 'Preparation and lodgement of individual builder licence applications with NSW Fair Trading, QBCC and other state regulators, including referee and experience documentation.',
+      description: 'Preparation and lodgement of individual builder licence applications with Building Commission NSW, QBCC and other state regulators, including referee and experience documentation.',
       provider: { '@id': 'https://tradelicencesolutions.com.au/#organization' },
       areaServed: { '@type': 'Country', name: 'Australia' },
       offers: offer(2000, 'Builder licence application — from $2,000'),
@@ -248,14 +248,14 @@ export const pages = {
           </ul>
 
           <div class="quick-answer" style="margin-top:2rem;">
-            <p><strong>In short:</strong> A builder licence lets you contract directly with clients, run your own sites and legally quote for residential work over $5,000. Most applications that stall fail on experience documentation or referees — not qualifications. Dan prepares and lodges your NSW Fair Trading, QBCC or other state application <strong>from $2,000</strong>, built to be approved the first time.</p>
+            <p><strong>In short:</strong> A builder licence lets you contract directly with clients, run your own sites and legally quote for residential work over $5,000 in NSW (other states set their own thresholds). Most applications that stall fail on experience documentation or referees — not qualifications. Dan prepares your application for NSW, QBCC or other state regulators <strong>from $2,000</strong>. You lodge it, and we stay with you until it's issued.</p>
           </div>
 
           <h2>What a builder licence lets you do</h2>
           <ul>
             <li>Contract, manage and supervise residential building work in your own name or under your company</li>
             <li>Take on new home builds, renovations and extensions</li>
-            <li>Legally advertise and quote for work valued over $5,000</li>
+            <li>Legally advertise and quote for work over your state's threshold (NSW: $5,000)</li>
             <li>Supervise subcontractors at every stage of construction</li>
           </ul>
 
@@ -286,7 +286,7 @@ export const pages = {
           <div class="faq-list">
             <details>
               <summary>How much does a builder licence application cost?</summary>
-              <div class="faq-answer"><p>Dan's fee starts from $2,000, covering document preparation, referee and experience statements, lodgement and follow-up with the regulator. Government lodgement fees are separate and vary by state.</p></div>
+              <div class="faq-answer"><p>Dan's fee starts from $2,000, covering document preparation, referee and experience statements, and follow-up until your licence is issued. Government lodgement fees are separate and vary by state.</p></div>
             </details>
             <details>
               <summary>Why do builder licence applications get delayed?</summary>
@@ -361,7 +361,7 @@ export const pages = {
             <li>Confirms which licence type applies to your trade and state</li>
             <li>Checks your qualifications and experience against the requirements</li>
             <li>Prepares all forms and documentation</li>
-            <li>Lodges your application</li>
+            <li>Prepares your application for you to lodge</li>
             <li>Follows up with the regulator until your licence is issued</li>
           </ul>
 
@@ -378,7 +378,7 @@ export const pages = {
             </details>
             <details>
               <summary>How much does a trade contractor licence cost?</summary>
-              <div class="faq-answer"><p>From $495, including checking your qualifications and experience, preparing the forms, lodging the application and following up with the regulator. Government lodgement fees are separate and vary by state.</p></div>
+              <div class="faq-answer"><p>From $495, including checking your qualifications and experience, preparing the forms, and following up until it's issued. Government lodgement fees are separate and vary by state.</p></div>
             </details>
             <details>
               <summary>What can't Dan help with?</summary>
@@ -428,21 +428,21 @@ export const pages = {
           </ul>
 
           <div class="quick-answer" style="margin-top:2rem;">
-            <p><strong>In short:</strong> In NSW you need an electrical licence before you do any wiring work, whatever the cost or type of job. Plumbing and drainage has its own licence, covering plumbing, water plumbing and draining. Both come from NSW Fair Trading. Dan checks your qualifications and experience, prepares the application and lodges it for you, <strong>from $1,500 ex GST</strong>, including document preparation and regulator follow-up.</p>
+            <p><strong>In short:</strong> In NSW you need an electrical licence before you do any wiring work, whatever the cost or type of job. Plumbing and drainage has its own licence, covering plumbing, water plumbing and draining. Both come from Building Commission NSW. Dan checks your qualifications and experience and prepares the application, <strong>from $1,500 ex GST</strong>. You lodge it, and we stay with you until it's issued.</p>
           </div>
 
           <h2 style="margin-top:2rem;">How it works, step by step</h2>
           <ol class="step-cards">
             <li><strong>Confirm your licence type.</strong> Electrical and plumbing each have their own licence types in NSW. Dan helps you pick the right one.</li>
             <li><strong>Check your qualifications and experience.</strong> You need approved qualifications and experience before you can apply. For plumbing, a referee statement is also needed for each category.</li>
-            <li><strong>Dan prepares and lodges the application</strong> with NSW Fair Trading.</li>
+            <li><strong>Dan prepares the application</strong>. You lodge it with Building Commission NSW, and we stay with you until it's issued.</li>
             <li><strong>Dan follows up</strong> until your licence is issued, and explains what to do next.</li>
           </ol>
 
           <div class="price-card">
             <p class="price-card__label">Dan's fee</p>
             <p class="price-card__amount">from $1,500</p>
-            <p class="price-card__note">Ex GST. NSW Fair Trading government fees are separate from Dan's fee.</p>
+            <p class="price-card__note">Ex GST. Building Commission NSW government fees are separate from Dan's fee.</p>
             <a href="/contact" class="btn btn--primary">Book a free 15-minute call</a>
           </div>
 
@@ -451,7 +451,7 @@ export const pages = {
             <li>Licensed electricians must submit Certificates of Compliance for electrical work (CCEW) through BCNSW eCert.</li>
             <li>The NSW Supervision Practice Standard sets the levels and ratios for supervising electrical apprentices.</li>
             <li>Some electricians licensed in Queensland, Victoria or the ACT can work in NSW under Automatic Mutual Recognition.</li>
-            <li>Government fees are set by NSW Fair Trading and are separate from Dan's fee.</li>
+            <li>Government fees are set by Building Commission NSW and are separate from Dan's fee.</li>
           </ul>
 
           <div class="cta-block" style="margin-top:2rem;">
@@ -473,7 +473,7 @@ export const pages = {
             </details>
             <details>
               <summary>How much does it cost?</summary>
-              <div class="faq-answer"><p>Dan's fee starts from $1,500, covering document preparation, lodgement and follow-up with the regulator. NSW Fair Trading publishes its government fees each year, and they are separate from Dan's fee.</p></div>
+              <div class="faq-answer"><p>Dan's fee starts from $1,500, covering document preparation and follow-up until it's issued. NSW Building Commission publishes its government fees each year, and they are separate from Dan's fee.</p></div>
             </details>
             <details>
               <summary>Can you help with a company licence?</summary>
@@ -621,14 +621,14 @@ export const pages = {
 
   // ===== NSW =====
   '/nsw': {
-    title: 'NSW Builder & Trade Licences — NSW Fair Trading | Trade Licence Solutions',
-    description: 'Get your NSW builder licence or trade contractor licence approved the first time. Dan Pleaner handles all NSW Fair Trading applications. From $550.',
+    title: 'NSW Builder & Trade Licences — Building Commission NSW | Trade Licence Solutions',
+    description: 'Get your NSW builder licence or trade contractor licence done right the first time. Dan Pleaner handles all Building Commission NSW applications. From $550.',
     content: `
       <section class="hero hero--inner">
         <div class="container">
           <p class="breadcrumb"><a href="/states">States</a></p>
           <h1>New South Wales licensing</h1>
-          <p style="color:rgba(255,255,255,0.85);max-width:580px;margin-top:0.5rem;">NSW Fair Trading is the regulator for builder and trade contractor licences in New South Wales. Dan knows the NSW system inside out.</p>
+          <p style="color:rgba(255,255,255,0.85);max-width:580px;margin-top:0.5rem;">Building Commission NSW is the regulator for builder and trade contractor licences in New South Wales. Dan knows the NSW system inside out.</p>
         </div>
       </section>
 
@@ -645,11 +645,11 @@ export const pages = {
           <h2 style="margin-top:2rem;">The NSW rules you need to know</h2>
           <p>In NSW, you need a contractor licence if the value of residential building work you contract, sub-contract or advertise for exceeds $5,000 (including labour and materials, GST included).</p>
           <p>Your <strong>company</strong> must hold its own licence — your personal licence does not cover the company's activities. This catches many experienced builders off guard, with fines of up to $110,000 for non-compliance.</p>
-          <p>If your qualified supervisor leaves, you have <strong>7 days</strong> to notify NSW Fair Trading and nominate a replacement. Missing this window puts your licence at risk.</p>
+          <p>If your qualified supervisor leaves, you have <strong>7 days</strong> to notify Building Commission NSW and nominate a replacement. Missing this window puts your licence at risk.</p>
 
           <h2 style="margin-top:2rem;">Official NSW regulator</h2>
           <p>
-            <a href="https://www.fairtrading.nsw.gov.au/trades-and-businesses/construction-and-trade-essentials/contractor-licences" target="_blank" rel="noopener" class="inline-link">NSW Fair Trading — contractor licences ↗</a>
+            <a href="https://www.fairtrading.nsw.gov.au/trades-and-businesses/construction-and-trade-essentials/contractor-licences" target="_blank" rel="noopener" class="inline-link">Building Commission NSW — contractor licences ↗</a>
           </p>
 
           <div class="cta-block" style="margin-top:2rem;">
@@ -663,7 +663,7 @@ export const pages = {
   // ===== QLD =====
   '/qld': {
     title: 'Queensland Builder & Trade Licences — QBCC | Trade Licence Solutions',
-    description: 'Get your QBCC builder or contractor licence approved the first time. Dan Pleaner handles all Queensland licence applications. From $550.',
+    description: 'Get your QBCC builder or contractor licence done right the first time. Dan Pleaner handles all Queensland licence applications. From $550.',
     content: `
       <section class="hero hero--inner">
         <div class="container">
@@ -701,20 +701,20 @@ export const pages = {
 
   // ===== VIC =====
   '/vic': {
-    title: 'Victoria Builder & Trade Licences — Building Commission VIC | Trade Licence Solutions',
-    description: 'Get your Victorian builder or trade licence through the Building Commission VIC. Dan Pleaner handles VIC licence applications from $550.',
+    title: 'Victoria Builder & Trade Licences — Building and Plumbing Commission (BPC) | Trade Licence Solutions',
+    description: 'Get your Victorian builder or trade licence through the Building and Plumbing Commission (BPC). Dan Pleaner handles VIC licence applications from $550.',
     content: `
       <section class="hero hero--inner">
         <div class="container">
           <p class="breadcrumb"><a href="/states">States</a></p>
           <h1>Victoria licensing</h1>
-          <p style="color:rgba(255,255,255,0.85);max-width:580px;margin-top:0.5rem;">The Building Commission Victoria (formerly the VBA) is the regulator for all building and plumbing practitioners in Victoria.</p>
+          <p style="color:rgba(255,255,255,0.85);max-width:580px;margin-top:0.5rem;">The Building and Plumbing Commission (BPC, formerly the VBA) is the regulator for all building and plumbing practitioners in Victoria.</p>
         </div>
       </section>
       <section class="section">
         <div class="container container--narrow">
           <p>Dan assists with Victorian domestic building and trade licences, including mutual recognition for licensed practitioners from other states. The VIC system has specific requirements around minimum insurance levels and financial reporting.</p>
-          <p><a href="https://www.buildingcommission.com.au/practitioners/registration-and-licensing" target="_blank" rel="noopener" class="inline-link">Building Commission VIC — registration and licensing ↗</a></p>
+          <p><a href="https://www.buildingcommission.com.au/practitioners/registration-and-licensing" target="_blank" rel="noopener" class="inline-link">Building and Plumbing Commission (BPC) — registration and licensing ↗</a></p>
           <div class="cta-block" style="margin-top:2rem;">
             <a href="/check-eligibility" class="btn btn--primary">Check eligibility</a>
           </div>
@@ -745,7 +745,7 @@ export const pages = {
             </a>
             <a href="/new-south-wales" class="state-tile">
               <span class="state-tile__name">New South Wales</span>
-              <span class="state-tile__detail">NSW Fair Trading</span>
+              <span class="state-tile__detail">Building Commission NSW</span>
             </a>
             <a href="/northern-territory" class="state-tile">
               <span class="state-tile__name">Northern Territory</span>
@@ -765,11 +765,11 @@ export const pages = {
             </a>
             <a href="/victoria" class="state-tile">
               <span class="state-tile__name">Victoria</span>
-              <span class="state-tile__detail">Building Commission VIC</span>
+              <span class="state-tile__detail">Building and Plumbing Commission (BPC)</span>
             </a>
             <a href="/western-australia" class="state-tile">
               <span class="state-tile__name">Western Australia</span>
-              <span class="state-tile__detail">Building and Energy (DMIRS)</span>
+              <span class="state-tile__detail">Building and Energy (WA)</span>
             </a>
           </div>
         </div>
@@ -873,7 +873,7 @@ export const pages = {
             <div class="card">
               <div class="card__label">Build your business</div>
               <h3>Individual builder licence</h3>
-              <p>Contract directly with clients and run your own sites. Dan handles your NSW Fair Trading or QBCC application from go to approval.</p>
+              <p>Contract directly with clients and run your own sites. Dan handles your Building Commission NSW or QBCC application from start to finish.</p>
               <div class="card__price">From $2,000</div>
               <a href="/builder-licence" class="btn btn--navy">Learn more</a>
             </div>
@@ -947,7 +947,7 @@ export const pages = {
             <details>
               <summary>I'm moving from another state. Do I need new exams?</summary>
               <div class="faq-answer">
-                <p>Often not. Under Automatic Mutual Recognition (AMR), most licensed builders and trade contractors can notify the regulator and start working straight away. Some licence types still need a formal application. Dan's fee starts from $550 per state ex GST. See <a href="/mutual-recognition">mutual recognition</a> or <a href="/check-eligibility">check your eligibility</a>.</p>
+                <p>Sometimes. Under Automatic Mutual Recognition (AMR), some licensed builders and trade contractors can notify the regulator and start working straight away. Some licence types still need a formal application. Dan's fee starts from $550 per state ex GST. See <a href="/mutual-recognition">mutual recognition</a> or <a href="/check-eligibility">check your eligibility</a>.</p>
               </div>
             </details>
             <details>
@@ -973,7 +973,7 @@ export const pages = {
             <details>
               <summary>Which licences can Dan assist with?</summary>
               <div class="faq-answer">
-                <p>Dan assists with the majority of licences across the construction industry, including: QBCC licences in Queensland, NSW Fair Trading licences, Building Commission VIC licences, Consumer and Business Services (CBS) licences in SA, CBOS Tasmania, and Access Canberra ACT licences. He generally cannot assist with forklift and warehouse licences, white cards, or rigging in most states.</p>
+                <p>Dan assists with the majority of licences across the construction industry, including: QBCC licences in Queensland, Building Commission NSW licences, Building and Plumbing Commission (BPC) licences, Consumer and Business Services (CBS) licences in SA, CBOS Tasmania, and Access Canberra ACT licences. He generally cannot assist with forklift and warehouse licences, white cards, or rigging in most states.</p>
               </div>
             </details>
             <details>
@@ -985,7 +985,7 @@ export const pages = {
             <details>
               <summary>Does Trade Licence Solutions issue the licence itself?</summary>
               <div class="faq-answer">
-                <p>No. Each state and territory has its own government body that issues licences. Dan's role is to prepare your application, lodge it with the right regulator, and follow up until your licence is issued.</p>
+                <p>No. Each state and territory has its own government body that issues licences. Dan's role is to prepare your application. You lodge it with the right regulator, and we stay with you until your licence is issued.</p>
               </div>
             </details>
             <details>
@@ -1009,13 +1009,13 @@ export const pages = {
             <details>
               <summary>What's the 7-day supervisor rule?</summary>
               <div class="faq-answer">
-                <p>In NSW, if your nominated qualified supervisor leaves your business, you have just 7 days to notify NSW Fair Trading and nominate a replacement. If you don't, your company licence is at risk. Most business owners don't know this rule exists. Dan makes sure you do — and helps you stay compliant.</p>
+                <p>In NSW, if your nominated qualified supervisor leaves your business, you have just 7 days to notify Building Commission NSW and nominate a replacement. If you don't, your company licence is at risk. Most business owners don't know this rule exists. Dan makes sure you do — and helps you stay compliant.</p>
               </div>
             </details>
             <details>
               <summary>What is automatic mutual recognition (AMR)?</summary>
               <div class="faq-answer">
-                <p>Automatic Mutual Recognition (AMR) allows most licensed builders and trade contractors to notify the regulator in another state and start working there immediately — without a new application. It applies in most states for most licence types. Dan confirms whether AMR applies in your situation and handles the notification. <a href="/mutual-recognition">Learn more about mutual recognition →</a></p>
+                <p>Automatic Mutual Recognition (AMR) may allow licensed builders and trade contractors to notify the regulator in another state and start working there — without a new application. It applies in some states and for some licence types only. Dan confirms whether AMR applies in your situation and handles the notification. <a href="/mutual-recognition">Learn more about mutual recognition →</a></p>
               </div>
             </details>
             <details>
@@ -1079,11 +1079,11 @@ export const pages = {
       <section class="section section--grey">
         <div class="container container--narrow">
           <p class="section-label text-center">Why choose us</p>
-          <h2 class="text-center">Expert advice. Personal support. First-time approval.</h2>
+          <h2 class="text-center">Expert advice. Personal support. Applications done right first time.</h2>
           <ul style="max-width:640px;margin:1.5rem auto 0;line-height:1.9;">
             <li>Honest, professional advice based on real experience in licensing and building</li>
             <li>A tailored plan for your business, licence type and goals</li>
-            <li>Strong, accurate applications, prepared so you get approved first time</li>
+            <li>Strong, accurate applications, prepared properly the first time so there are fewer delays</li>
             <li>Referee statement and documentation help</li>
             <li>One-on-one support from Dan, from first call to approval</li>
             <li>Up to date with the latest licensing requirements</li>
@@ -1270,7 +1270,7 @@ export const pages = {
         <p>When you use the contact form or the licence readiness check, we collect what you enter — typically your name, phone number, the state and licence type you're asking about, and, if you choose to add them, your email and a message. Nothing else is required to use the site.</p>
 
         <h3 style="margin-top:1.5rem;">How it's used</h3>
-        <p>Information you submit is sent straight to Dan (as an email, and saved in a private enquiry log he uses to track enquiries) so he can call you back. It's used only to respond to your enquiry and, if you go ahead, to help with your licence application. It is not sold, and it is not shared with anyone else — except the relevant state licensing regulator where that's genuinely needed to process your application (for example, NSW Fair Trading or the QBCC).</p>
+        <p>Information you submit is sent straight to Dan (as an email, and saved in a private enquiry log he uses to track enquiries) so he can call you back. It's used only to respond to your enquiry and, if you go ahead, to help with your licence application. It is not sold, and it is not shared with anyone else — except the relevant state licensing regulator where that's genuinely needed to process your application (for example, Building Commission NSW or the QBCC).</p>
 
         <h3 style="margin-top:1.5rem;">Analytics</h3>
         <p>This site uses two tools to understand how it's used:</p>
@@ -1293,7 +1293,7 @@ export const pages = {
         <p>This website is published by Dan Pleaner, trading as Trade Licence Solutions. Content on this site is general information only and doesn't take the place of a conversation with Dan about your specific situation — pricing, timeframes and eligibility are always confirmed in your free call.</p>
 
         <h3 style="margin-top:1.5rem;">No guarantee of approval</h3>
-        <p>Trade Licence Solutions prepares and lodges licence applications on your behalf. The decision to approve or refuse any licence rests entirely with the relevant state or territory regulator (such as NSW Fair Trading or the QBCC) — not with Trade Licence Solutions. We can't and don't guarantee approval.</p>
+        <p>Trade Licence Solutions prepares licence applications. You lodge them with the regulator, and we stay with you until the licence is issued. The decision to approve or refuse any licence rests entirely with the relevant state or territory regulator (such as Building Commission NSW or the QBCC) — not with Trade Licence Solutions. We can't and don't guarantee approval.</p>
 
         <h3 style="margin-top:1.5rem;">Not a training organisation</h3>
         <p>Trade Licence Solutions is not a registered training organisation and doesn't issue qualifications. Where a qualification is needed, we can point you to a suitable training provider, but the training itself isn't part of this service.</p>

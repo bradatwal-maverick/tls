@@ -440,14 +440,14 @@ function buildReadinessResult(licenceType, firstName) {
         <li>Insurance (public liability + home warranty where applicable)</li>
         <li>Fit and proper person declaration</li>
       </ul>
-      <p>Dan's fee for a builder licence application is <strong>from $2,000</strong> — including all preparation, lodgement and follow-up with the regulator.</p>
+      <p>Dan's fee for a builder licence application is <strong>from $2,000</strong> — including all preparation and follow-up until it's issued. You lodge it with the regulator.</p>
     `;
   } else if (licenceType === 'company') {
     heading = `${name}, here's what a company licence involves`;
     body = `
       <p>A company contractor licence lets your Pty Ltd entity hold the licence — not just an individual. This protects you personally and is essential for growth.</p>
       <ul>
-        <li>A qualified supervisor must be nominated (and notified within 7 days if they leave — or your licence is at risk)</li>
+        <li>A qualified supervisor must be nominated (most states set a short deadline to notify if they leave; in NSW it is 7 days — or your licence is at risk)</li>
         <li>Company must meet financial fitness requirements</li>
         <li>Directors need fit and proper person declarations</li>
         <li>Insurance held in the company name</li>
@@ -459,7 +459,7 @@ function buildReadinessResult(licenceType, firstName) {
     body = `
       <p>If you hold a licence in one Australian state, you may be able to work in another state without sitting new exams — this is called mutual recognition.</p>
       <ul>
-        <li><strong>Automatic Mutual Recognition (AMR)</strong> applies in most states — you notify the regulator rather than apply</li>
+        <li><strong>Automatic Mutual Recognition (AMR)</strong> applies in some states and licence types — you notify the regulator rather than apply</li>
         <li>Some states and licence types still require a formal application</li>
         <li>Endorsement is state-specific — Dan handles the paperwork so you don't miss a step</li>
       </ul>

@@ -14,7 +14,7 @@ export const FIELDS = [
   { key: 'electrical_price', group: 'Prices (ex GST)', label: 'Electrical and plumbing licence, fee from', help: 'Shown on the electrical and plumbing page.', type: 'price', def: '1500' },
   { key: 'trade_price', group: 'Prices (ex GST)', label: 'Trade contractor licence, fee from', help: 'Shown on the trade contractor, prices and state pages.', type: 'price', def: '495' },
   { key: 'phone', group: 'Phone', label: 'Phone number', help: 'Changes the number and the tap-to-call link on every page.', type: 'phone', def: '0412 767 129' },
-  { key: 'hero_headline', group: 'Home page', label: 'Main headline', help: 'The big heading at the top of the home page.', type: 'text', max: 70, def: 'Your Trade Licence, Approved First Time' },
+  { key: 'hero_headline', group: 'Home page', label: 'Main headline', help: 'The big heading at the top of the home page.', type: 'text', max: 70, def: 'Get Your Trade Licence Application Right the First Time' },
   { key: 'hero_subline', group: 'Home page', label: 'Line under the headline', help: 'The short line under the headline.', type: 'text', max: 90, def: 'Takes less than 30 seconds' },
   { key: 'banner_text', group: 'Notice at the top of every page', label: 'Notice (leave empty for none)', help: 'A short message in a yellow bar, for example "Closed 24 Dec to 2 Jan. Back 3 Jan."', type: 'longtext', max: 200, def: '' },
 ];
