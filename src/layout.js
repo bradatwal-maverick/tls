@@ -109,13 +109,17 @@ export function layout(page, css, ctx = {}) {
   <meta property="og:title" content="${title}">
   <meta property="og:description" content="${description}">
   <meta property="og:url" content="${pageUrl}">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://tradelicencesolutions.com.au/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://tradelicencesolutions.com.au/images/og-image.png">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
-  <meta name="theme-color" content="#0b5cad">
+  <meta name="theme-color" content="#004786">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -131,7 +135,7 @@ ${organizationJsonLd()}${faqJsonLd(page.content || '')}${page.schema ? `\n  <scr
   <nav class="nav" role="navigation" aria-label="Main navigation">
     <input type="checkbox" id="nav-check" class="nav__check" aria-label="Menu" aria-expanded="false">
     <a href="/" class="nav__logo" aria-label="Trade Licence Solutions — home">
-      <img src="/images/logo.png" alt="Trade Licence Solutions" width="78" height="78">
+      <img src="/images/logo.png" alt="Trade Licence Solutions" width="180" height="60">
     </a>
     <ul id="nav-menu" class="nav__links" role="list">
       <li class="nav__item nav__item--has-sub">
