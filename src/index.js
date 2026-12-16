@@ -71,6 +71,11 @@ export default {
 // Old NSW domain: every address moves to the matching new page (301), or to the home page if there is no match
 const OLD_DOMAIN = 'tradelicencesolutionsnsw.com.au';
 const OLD_DOMAIN_RULES = [
+  // Topic pages first, so "nsw-electrical-licence" goes to the electrical page, not the NSW state page
+  [/mutual/, '/mutual-recognition'],
+  [/company|partnership/, '/company-licence'],
+  [/electric|plumb|drain/, '/electrical-plumbing-licence'],
+  [/builder/, '/builder-licence'],
   [/new-south-wales|nsw/, '/new-south-wales'],
   [/queensland|qld/, '/queensland'],
   [/victoria|\bvic\b/, '/victoria'],
@@ -80,14 +85,10 @@ const OLD_DOMAIN_RULES = [
   [/tasmania|\btas\b/, '/tasmania'],
   [/northern-territory|\bnt\b/, '/northern-territory'],
   [/price|pricing|cost|fee/, '/pricing'],
-  [/faq|question/, '/faq'],
+  [/faq|question|refus|rfi|knock/, '/faq'],
   [/contact|enquir|book/, '/contact'],
   [/about|story/, '/about'],
   [/privacy/, '/privacy'],
-  [/mutual/, '/mutual-recognition'],
-  [/company|partnership/, '/company-licence'],
-  [/builder/, '/builder-licence'],
-  [/electric|plumb|drain/, '/electrical-plumbing-licence'],
   [/trade|contractor|licence|license/, '/trade-contractor'],
   [/service/, '/services'],
   [/guide|blog|state/, '/states'],

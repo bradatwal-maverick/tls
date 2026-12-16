@@ -44,6 +44,8 @@ function organizationJsonLd() {
     telephone: '+61412767129',
     description: 'Trade licence specialist helping tradies and builders get builder, company, mutual recognition and trade contractor licences in all 8 Australian states and territories. Dan Pleaner answers his own phone.',
     areaServed: AU_STATES.map((name) => ({ '@type': 'AdministrativeArea', name, containedInPlace: { '@type': 'Country', name: 'Australia' } })),
+    logo: `${SITE}/images/logo.png`,
+    image: `${SITE}/images/logo.png`,
     founder: { '@type': 'Person', name: 'Dan Pleaner' },
   });
 }
@@ -221,11 +223,14 @@ ${callBar}
     <div class="footer-col">
       <h3>By state</h3>
       <ul>
-        <li><a href="/australian-capital-territory">ACT</a></li>
+        <li><a href="/australian-capital-territory">Australian Capital Territory</a></li>
         <li><a href="/new-south-wales">New South Wales</a></li>
+        <li><a href="/northern-territory">Northern Territory</a></li>
         <li><a href="/queensland">Queensland</a></li>
         <li><a href="/south-australia">South Australia</a></li>
+        <li><a href="/tasmania">Tasmania</a></li>
         <li><a href="/victoria">Victoria</a></li>
+        <li><a href="/western-australia">Western Australia</a></li>
         <li><a href="/states">All states →</a></li>
       </ul>
     </div>
