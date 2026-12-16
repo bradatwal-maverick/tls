@@ -83,13 +83,13 @@ export const pages = {
                   <li>Regulator follow-up</li>
                   <li>Supervisor compliance advice</li>
                 </ul>
-                <a href="/contact" class="btn btn--primary" style="width:100%;display:block;text-align:center;">Book a Callback</a>
+                <a href="/check-eligibility" class="btn btn--primary" style="width:100%;display:block;text-align:center;">Check eligibility</a>
               </div>
             </div>
           </div>
 
           <div class="cta-block" style="margin-top:2.5rem;">
-            <a href="/contact" class="btn btn--primary">Book a Callback online</a>
+            <a href="/check-eligibility" class="btn btn--primary">Check eligibility</a>
           </div>
 
           <h2 style="margin-top:2.5rem;">Company licence FAQs</h2>
@@ -188,7 +188,7 @@ export const pages = {
           </div>
 
           <div class="cta-block">
-            <a href="/contact" class="btn btn--primary">Book a Callback</a>
+            <a href="/check-eligibility" class="btn btn--primary">Check eligibility</a>
           </div>
 
           <h2 style="margin-top:2.5rem;">Mutual recognition FAQs</h2>
@@ -279,7 +279,7 @@ export const pages = {
           </div>
 
           <div class="cta-block" style="margin-top:2rem;">
-            <a href="/contact" class="btn btn--primary">Book a Callback</a>
+            <a href="/check-eligibility" class="btn btn--primary">Check eligibility</a>
           </div>
 
           <h2 style="margin-top:2.5rem;">Builder licence FAQs</h2>
@@ -366,7 +366,7 @@ export const pages = {
           </ul>
 
           <div class="cta-block" style="margin-top:2rem;">
-            <a href="/contact" class="btn btn--primary">Book a Callback</a>
+            <a href="/check-eligibility" class="btn btn--primary">Check eligibility</a>
             <a href="/pricing" class="btn btn--navy">See pricing</a>
           </div>
 
@@ -488,20 +488,19 @@ export const pages = {
   // ===== PRICING =====
   '/pricing': {
     title: 'Pricing — Trade Licence Solutions',
-    description: 'Transparent, all-inclusive pricing for trade licence applications. Builder licences from $2,000. Company licences and mutual recognition from $550. No hidden fees.',
+    description: 'Clear licence pricing for builders, trade contractors, company, electrical and plumbing and mutual recognition. Free 15-minute call first, then a $150 consultation credited to your full fee.',
     content: `
       <section class="hero hero--inner">
         <div class="container">
-          
           <h1>Pricing</h1>
-          <p style="color:rgba(255,255,255,0.85);margin-top:0.5rem;">No hidden fees. No surprises. Everything included.</p>
+          <p style="color:rgba(255,255,255,0.85);margin-top:0.5rem;">Every service, what it starts from, and how the steps work. No hidden fees.</p>
         </div>
       </section>
 
       <section class="section">
         <div class="container">
           <div class="compare-bar" style="max-width:760px;margin:0 auto 2rem;">
-            <strong>Price check:</strong> Builder licences start from $2,000, all-inclusive. Company licences and mutual recognition start from $550.
+            <strong>Prices are ex GST and Australia-wide.</strong> Government fees are extra. They're paid to your state regulator, and Dan tells you roughly what they'll be on your free call.
           </div>
 
           <div class="pricing-grid">
@@ -515,12 +514,31 @@ export const pages = {
                   <li>Eligibility and experience check</li>
                   <li>Referee statement preparation</li>
                   <li>Full document preparation</li>
-                  <li>Application lodgement</li>
+                  <li>Application lodgement walkthrough</li>
                   <li>Regulator follow-up</li>
-                  <li>NSW and QLD covered</li>
+                  <li>Australia-wide</li>
                 </ul>
-                <a href="/contact" class="btn btn--navy" style="display:block;text-align:center;">Book a Callback</a>
-                <a href="/apply" class="btn btn--outline" style="display:block;text-align:center;margin-top:0.75rem;" onclick="window.trackEvent&&trackEvent('apply_now_click',{step:'pricing',licence:'builder'}); window.trackIntent&&trackIntent('apply_click',{step:'pricing',licence:'builder'})">Apply now</a>
+                <a href="/check-eligibility" class="btn btn--navy" style="display:block;text-align:center;">Check eligibility</a>
+                <a href="tel:+61412767129" class="btn btn--outline" style="display:block;text-align:center;margin-top:0.75rem;">Call Dan on 0412 767 129</a>
+              </div>
+            </div>
+
+            <div class="pricing-card">
+              <div class="pricing-card__header">
+                <h3>Trade contractor licence</h3>
+                <div class="pricing-card__price">From $495</div>
+              </div>
+              <div class="pricing-card__body">
+                <ul class="pricing-card__features">
+                  <li>Eligibility check for your trade</li>
+                  <li>Qualification and experience check</li>
+                  <li>Full document preparation</li>
+                  <li>Application lodgement walkthrough</li>
+                  <li>Regulator follow-up</li>
+                  <li>Australia-wide</li>
+                </ul>
+                <a href="/check-eligibility" class="btn btn--navy" style="display:block;text-align:center;">Check eligibility</a>
+                <a href="tel:+61412767129" class="btn btn--outline" style="display:block;text-align:center;margin-top:0.75rem;">Call Dan on 0412 767 129</a>
               </div>
             </div>
 
@@ -532,21 +550,40 @@ export const pages = {
               <div class="pricing-card__body">
                 <ul class="pricing-card__features">
                   <li>Eligibility check</li>
+                  <li>Supervisor and company set-up advice</li>
                   <li>Full document preparation</li>
-                  <li>Application lodgement</li>
+                  <li>Application lodgement walkthrough</li>
                   <li>Regulator follow-up</li>
-                  <li>Supervisor compliance advice</li>
-                  <li>NSW and QLD covered</li>
+                  <li>Australia-wide</li>
                 </ul>
-                <a href="/contact" class="btn btn--primary" style="display:block;text-align:center;">Book a Callback</a>
-                <a href="/apply" class="btn btn--outline" style="display:block;text-align:center;margin-top:0.75rem;" onclick="window.trackEvent&&trackEvent('apply_now_click',{step:'pricing',licence:'company'}); window.trackIntent&&trackIntent('apply_click',{step:'pricing',licence:'company'})">Apply now</a>
+                <a href="/check-eligibility" class="btn btn--primary" style="display:block;text-align:center;">Check eligibility</a>
+                <a href="tel:+61412767129" class="btn btn--outline" style="display:block;text-align:center;margin-top:0.75rem;">Call Dan on 0412 767 129</a>
+              </div>
+            </div>
+
+            <div class="pricing-card">
+              <div class="pricing-card__header">
+                <h3>Electrical and plumbing</h3>
+                <div class="pricing-card__price">From $1,500</div>
+              </div>
+              <div class="pricing-card__body">
+                <ul class="pricing-card__features">
+                  <li>Eligibility check for your trade</li>
+                  <li>Qualification and experience check</li>
+                  <li>Full document preparation</li>
+                  <li>Application lodgement walkthrough</li>
+                  <li>Regulator follow-up</li>
+                  <li>Rules checked for your state</li>
+                </ul>
+                <a href="/check-eligibility" class="btn btn--navy" style="display:block;text-align:center;">Check eligibility</a>
+                <a href="tel:+61412767129" class="btn btn--outline" style="display:block;text-align:center;margin-top:0.75rem;">Call Dan on 0412 767 129</a>
               </div>
             </div>
 
             <div class="pricing-card">
               <div class="pricing-card__header">
                 <h3>Mutual recognition</h3>
-                <div class="pricing-card__price">From $550</div>
+                <div class="pricing-card__price">From $550 per state</div>
               </div>
               <div class="pricing-card__body">
                 <ul class="pricing-card__features">
@@ -557,13 +594,26 @@ export const pages = {
                   <li>Regulator follow-up</li>
                   <li>All 8 states and territories</li>
                 </ul>
-                <a href="/contact" class="btn btn--navy" style="display:block;text-align:center;">Book a Callback</a>
-                <a href="/apply" class="btn btn--outline" style="display:block;text-align:center;margin-top:0.75rem;" onclick="window.trackEvent&&trackEvent('apply_now_click',{step:'pricing',licence:'mutual-recognition'}); window.trackIntent&&trackIntent('apply_click',{step:'pricing',licence:'mutual-recognition'})">Apply now</a>
+                <a href="/check-eligibility" class="btn btn--navy" style="display:block;text-align:center;">Check eligibility</a>
+                <a href="tel:+61412767129" class="btn btn--outline" style="display:block;text-align:center;margin-top:0.75rem;">Call Dan on 0412 767 129</a>
               </div>
             </div>
           </div>
+        </div>
+      </section>
 
-          <p style="text-align:center;color:var(--mid-grey);margin-top:2rem;font-size:0.9rem;">All prices are AUD and include GST. Final pricing confirmed in your free 15-minute call based on your specific situation and state.</p>
+      <section class="section">
+        <div class="container container--narrow">
+          <h2>How the fee works</h2>
+          <ol>
+            <li><strong>Free 15-minute call.</strong> Dan tells you which licence you need, roughly what it costs and how long it takes. No obligation.</li>
+            <li><strong>$150 consultation (ex GST).</strong> A deeper look at your situation, your evidence and your plan.</li>
+            <li><strong>Full fee.</strong> The fee from the table above for your licence. The $150 consultation comes off this full fee if you go ahead.</li>
+          </ol>
+          <div class="cta-block" style="margin-top:2rem;">
+            <a href="/check-eligibility" class="btn btn--primary">Check eligibility</a>
+            <a href="tel:+61412767129" class="btn btn--outline">Call Dan on 0412 767 129</a>
+          </div>
         </div>
       </section>
     `,
@@ -603,7 +653,7 @@ export const pages = {
           </p>
 
           <div class="cta-block" style="margin-top:2rem;">
-            <a href="/contact" class="btn btn--primary">Book a Callback</a>
+            <a href="/check-eligibility" class="btn btn--primary">Check eligibility</a>
           </div>
         </div>
       </section>
@@ -642,7 +692,7 @@ export const pages = {
           </p>
 
           <div class="cta-block" style="margin-top:2rem;">
-            <a href="/contact" class="btn btn--primary">Book a Callback</a>
+            <a href="/check-eligibility" class="btn btn--primary">Check eligibility</a>
           </div>
         </div>
       </section>
@@ -666,7 +716,7 @@ export const pages = {
           <p>Dan assists with Victorian domestic building and trade licences, including mutual recognition for licensed practitioners from other states. The VIC system has specific requirements around minimum insurance levels and financial reporting.</p>
           <p><a href="https://www.buildingcommission.com.au/practitioners/registration-and-licensing" target="_blank" rel="noopener" class="inline-link">Building Commission VIC — registration and licensing ↗</a></p>
           <div class="cta-block" style="margin-top:2rem;">
-            <a href="/contact" class="btn btn--primary">Book a Callback</a>
+            <a href="/check-eligibility" class="btn btn--primary">Check eligibility</a>
           </div>
         </div>
       </section>
@@ -736,7 +786,7 @@ export const pages = {
       <section class="section"><div class="container container--narrow">
         <p>Building and trade licences in the ACT are issued by Access Canberra. Dan assists with ACT contractor licences and mutual recognition for interstate licensees.</p>
         <p><a href="https://www.accesscanberra.act.gov.au/app/answers/detail/a_id/1986" target="_blank" rel="noopener" class="inline-link">Access Canberra — building licences ↗</a></p>
-        <div class="cta-block" style="margin-top:2rem;"><a href="/contact" class="btn btn--primary">Book a Callback</a></div>
+        <div class="cta-block" style="margin-top:2rem;"><a href="/check-eligibility" class="btn btn--primary">Check eligibility</a></div>
       </div></section>
     `,
   },
@@ -749,7 +799,7 @@ export const pages = {
       <section class="section"><div class="container container--narrow">
         <p>Building and trade licences in South Australia are issued by Consumer and Business Services (CBS). Dan assists with SA contractor licences and mutual recognition.</p>
         <p><a href="https://www.cbs.sa.gov.au/licences/building" target="_blank" rel="noopener" class="inline-link">CBS South Australia — building licences ↗</a></p>
-        <div class="cta-block" style="margin-top:2rem;"><a href="/contact" class="btn btn--primary">Book a Callback</a></div>
+        <div class="cta-block" style="margin-top:2rem;"><a href="/check-eligibility" class="btn btn--primary">Check eligibility</a></div>
       </div></section>
     `,
   },
@@ -762,7 +812,7 @@ export const pages = {
       <section class="section"><div class="container container--narrow">
         <p>Building and trade licences in Western Australia are issued by Building and Energy, a division of the Department of Mines, Industry Regulation and Safety (DMIRS). Dan assists with WA builder and trade licences and mutual recognition.</p>
         <p><a href="https://www.buildingcommission.wa.gov.au/licensing" target="_blank" rel="noopener" class="inline-link">Building and Energy WA — licensing ↗</a></p>
-        <div class="cta-block" style="margin-top:2rem;"><a href="/contact" class="btn btn--primary">Book a Callback</a></div>
+        <div class="cta-block" style="margin-top:2rem;"><a href="/check-eligibility" class="btn btn--primary">Check eligibility</a></div>
       </div></section>
     `,
   },
@@ -775,7 +825,7 @@ export const pages = {
       <section class="section"><div class="container container--narrow">
         <p>Building and trade licences in Tasmania are issued by the Consumer, Building and Occupational Services (CBOS). Dan assists with Tasmanian contractor licences and mutual recognition from mainland states.</p>
         <p><a href="https://www.cbos.tas.gov.au/topics/licensing" target="_blank" rel="noopener" class="inline-link">CBOS Tasmania — licensing ↗</a></p>
-        <div class="cta-block" style="margin-top:2rem;"><a href="/contact" class="btn btn--primary">Book a Callback</a></div>
+        <div class="cta-block" style="margin-top:2rem;"><a href="/check-eligibility" class="btn btn--primary">Check eligibility</a></div>
       </div></section>
     `,
   },
@@ -787,7 +837,7 @@ export const pages = {
       <section class="hero hero--inner"><div class="container"><p class="breadcrumb"><a href="/states">States</a></p><h1>Northern Territory licensing</h1></div></section>
       <section class="section"><div class="container container--narrow">
         <p>Building and trade licences in the Northern Territory are issued by the NT Building Practitioners Board. Dan assists with NT contractor licences and mutual recognition.</p>
-        <div class="cta-block" style="margin-top:2rem;"><a href="/contact" class="btn btn--primary">Book a Callback</a></div>
+        <div class="cta-block" style="margin-top:2rem;"><a href="/check-eligibility" class="btn btn--primary">Check eligibility</a></div>
       </div></section>
     `,
   },
@@ -972,7 +1022,7 @@ export const pages = {
             </details>
           </div>
           <div class="cta-block" style="margin-top:2rem;">
-            <a href="/contact" class="btn btn--primary">Book a Callback with Dan</a>
+            <a href="/check-eligibility" class="btn btn--primary">Check eligibility</a>
             <a href="/apply" class="btn btn--outline" onclick="window.trackEvent&&trackEvent('apply_now_click',{step:'services'}); window.trackIntent&&trackIntent('apply_click',{step:'services'})">Apply now</a>
           </div>
         </div>
@@ -1016,7 +1066,7 @@ export const pages = {
               <p style="margin-top:1.5rem;"><img src="/images/dan-signature.png" alt="Daniel Pleaner signature" width="150" height="75" style="height:auto;max-width:150px;"></p>
               <p><strong>Daniel Pleaner</strong><br>Founder, Trade Licence Solutions Australia</p>
               <div class="cta-block">
-                <a href="/contact" class="btn btn--primary">Book a Callback with Dan</a>
+                <a href="/check-eligibility" class="btn btn--primary">Check eligibility</a>
               </div>
             </div>
           </div>
@@ -1125,7 +1175,8 @@ export const pages = {
           <div>
             <h2>Get in touch</h2>
             <p>The fastest way to find out where you stand is a 15-minute call with Dan. He'll tell you exactly what licence you need, what it'll cost, and how long it'll take — before you commit to anything.</p>
-            <p style="margin-top:1rem;"><strong>Or send a message below</strong> and Dan will call you back.</p>
+            <p style="margin-top:1rem;"><strong>Call Dan on <a href="tel:+61412767129" style="color:var(--orange);">0412 767 129</a></strong>. He answers his own phone, or calls you back the same or next business day.</p>
+            <p>Or send a message below and Dan will call you back.</p>
           </div>
           <div>
             <form class="check-form" style="box-shadow:var(--shadow);" method="POST" action="/contact-submitted">

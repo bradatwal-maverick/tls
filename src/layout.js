@@ -81,7 +81,8 @@ export function layout(page, css, ctx = {}) {
   const callBar = ctx.path === '/contact' ? '' : `<div class="call-bar" role="complementary" aria-label="Contact">
   <div class="call-bar__inner">
     <p>Ready to get your licence? Dan answers his own phone.</p>
-    <a href="/contact" class="btn btn--navy">Book a Callback</a>
+    <a href="/check-eligibility" class="btn btn--navy">Check eligibility</a>
+    <a href="tel:+61412767129" class="btn btn--call">Call Dan on 0412 767 129</a>
   </div>
 </div>
 `;
@@ -164,9 +165,10 @@ ${organizationJsonLd()}${faqJsonLd(page.content || '')}${page.schema ? `\n  <scr
         </ul>
       </li>
       <li class="nav__item"><a href="/pricing">Pricing</a></li>
-      <li class="nav__item"><a href="/contact" class="nav__cta">Book a Callback</a></li>
+      <li class="nav__item"><a href="/check-eligibility" class="nav__cta">Check eligibility</a></li>
     </ul>
     <div class="nav__actions">
+      <a href="tel:+61412767129" class="nav__call" aria-label="Call Dan on 0412 767 129" title="Call Dan on 0412 767 129"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></a>
       <label for="nav-check" class="nav__toggle" title="Menu">
         <span class="nav__toggle-bar"></span>
         <span class="nav__toggle-bar"></span>
@@ -225,12 +227,13 @@ ${callBar}
     </div>
   </div>
   <div class="footer-bottom">
+    <p class="footer-contact">Call Dan on <a href="tel:+61412767129">0412 767 129</a></p>
     <p>© 2026 Trade Licence Solutions · <a href="/privacy" style="color:rgba(255,255,255,0.65);">Privacy &amp; Terms</a></p>
     <p class="footer-credit">Future proofed by <a href="${credit}" target="_blank" rel="noopener">Maverick Digital &amp; AI</a></p>
   </div>
 </footer>
 
-<a href="/contact" class="ask-dan" aria-label="Check Eligibility in 30 Secs">
+<a href="/check-eligibility" class="ask-dan" aria-label="Check Eligibility in 30 Secs">
   <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H9l-5 4v-4H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg>
   <span class="ask-dan__long">Check Eligibility in 30 Secs</span><span class="ask-dan__short">Check in 30 Sec</span>
 </a>

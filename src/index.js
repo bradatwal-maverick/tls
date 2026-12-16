@@ -154,6 +154,7 @@ async function routeRequest(request, env, ctx) {
     // Standalone eligibility check: clean URL served from public/check-eligibility.html
     if (isGet && (path === '/check-eligibility' || path === '/apply')) {
       const asset = await env.ASSETS.fetch(new Request(new URL(path, request.url), request));
+      if (path === '/check-eligibility' && asset.ok) return eligibilityResponse(asset, env);
       return new Response(asset.body, {
         status: asset.status,
         headers: { ...Object.fromEntries(asset.headers), ...SECURITY_HEADERS },
@@ -219,6 +220,14 @@ async function stateResponse(asset, env) {
   headers.delete('ETag');
   Object.entries(SECURITY_HEADERS).forEach(([k, v]) => headers.set(k, v));
   return new Response(html, { status: asset.status, headers });
+}
+
+// The eligibility check gets the Turnstile key so its result form can show the same CAPTCHA as the contact form.
+async function eligibilityResponse(asset, env) {
+  const html = (await asset.text())
+    .replace('{{TURNSTILE_SITE_KEY}}', esc(env.TURNSTILE_SITE_KEY || ''))
+    .replace('{{TURNSTILE_SCRIPT}}', env.TURNSTILE_SITE_KEY ? '<script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>' : '');
+  return new Response(html, { status: asset.status, headers: { 'Content-Type': 'text/html;charset=UTF-8', ...SECURITY_HEADERS } });
 }
 
 function turnstileWidget(env) {
@@ -474,7 +483,7 @@ function buildReadinessResult(licenceType, firstName) {
         <div class="container container--narrow">
           ${body}
           <div class="cta-block">
-            <a href="/contact" class="btn btn--primary">Book a Callback with Dan</a>
+            <a href="/check-eligibility" class="btn btn--primary">Check eligibility</a>
             <a href="/readiness-check" class="btn btn--ghost">Start over</a>
           </div>
         </div>
