@@ -1024,6 +1024,60 @@ export const pages = {
                 <p>Timeframes vary significantly by state, licence type and the regulator's current workload. Dan gives you a realistic timeline in your free call. Dan works to keep your application from getting stuck in a back-and-forth with the regulator, which is typically how timelines blow out.</p>
               </div>
             </details>
+            <details>
+              <summary>Can I get a licence without a formal qualification?</summary>
+              <div class="faq-answer">
+                <p>Sometimes. Many licences expect a qualification, but recognition of prior learning (RPL) can count your experience towards it. Dan will tell you which route fits your trade on a free 15-minute call.</p>
+              </div>
+            </details>
+            <details>
+              <summary>Can I use my licence from another state?</summary>
+              <div class="faq-answer">
+                <p>Often, yes. Mutual recognition lets many licensed builders and trade contractors work in another state with a licence they already hold. Some states just need a notification, others need an application. Dan checks your licence against the state you want to work in. See <a href="/mutual-recognition">mutual recognition</a>.</p>
+              </div>
+            </details>
+            <details>
+              <summary>Do you help with licence renewals?</summary>
+              <div class="faq-answer">
+                <p>No. Dan helps people get their first licence, not renewals. Renewals are lodged directly with your state regulator. If you are not sure which regulator you deal with, Dan can point you to it on a free call.</p>
+              </div>
+            </details>
+            <details>
+              <summary>How do I check a builder or trade licence in my state?</summary>
+              <div class="faq-answer">
+                <p>Every state regulator has a public licence search on its website. Search for the regulator for your state, then look for its licence search or register.</p>
+              </div>
+            </details>
+            <details>
+              <summary>How much does a trade licence cost?</summary>
+              <div class="faq-answer">
+                <p>Dan's fee for a trade licence starts from $495. Company licences start from $550 and builder licences from $2,000. Dan is not registered for GST, so no GST is added to his fee. Government lodgement fees are separate and vary by state. The $150 consultation fee comes off the full fee if you go ahead.</p>
+              </div>
+            </details>
+            <details>
+              <summary>Is the Victorian Building Authority (VBA) now the BPC?</summary>
+              <div class="faq-answer">
+                <p>Yes. From 1 July 2025 the Building Practitioners Board (BPC) replaced the Victorian Building Authority (VBA) as the regulator for builders and trade licences in Victoria.</p>
+              </div>
+            </details>
+            <details>
+              <summary>What do I do if my application is refused for not enough experience?</summary>
+              <div class="faq-answer">
+                <p>Ask the regulator for the reason in writing first. Most refusals come down to experience that is not documented the way the regulator needs, such as wage records that do not show the hours or the roles. Book a free call and Dan will review your evidence and tell you what to add before you lodge again.</p>
+              </div>
+            </details>
+            <details>
+              <summary>What is a nominated supervisor, and what experience do I need?</summary>
+              <div class="faq-answer">
+                <p>A nominated supervisor is the qualified person a company names to be responsible for its licensed work. They need the qualification and experience for the licence class you are applying for. Dan explains what your supervisor needs and how to nominate them.</p>
+              </div>
+            </details>
+            <details>
+              <summary>What licence do I need for electrical, plumbing, fencing or excavation work?</summary>
+              <div class="faq-answer">
+                <p>Electrical and plumbing each have their own licence type. Fencing and excavation are usually trade contractor licences, but the exact licence depends on your state and the work you do. Dan confirms which one fits on a free 15-minute call.</p>
+              </div>
+            </details>
           </div>
           <div class="cta-block" style="margin-top:2rem;">
             <a href="/check-eligibility" class="btn btn--primary">Check eligibility</a>
